@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Travel Website</title>
+        <link rel="icon" href="images/image.jpg" type="image/jpeg">
+        <link rel="stylesheet" href="css/style.css">
+
+        <!--Bootstrap 5 Icons -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+            rel="stylesheet">
+
+        <!-- Bootstrap 5 CSS -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet">
+    </head>
+    <body>
+        
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+
+                <a class="navbar-brand" href="#">Travel Explorer</a>
+
+                <!-- Toggle Button -->
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav"
+                    aria-controls="navbarNav"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Navbar Links -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#About">About</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#Features">Features</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#Services">Services</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                                href="#Destinations">Destinations</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#RoomBooking">Room
+                                Booking</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#Contact">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+
+        <section class="hero-section d-flex align-items-center">
+            <div class="container">
+                <div class="row align-items-center">
+
+                    <!-- Left Side: Travel Banner Image -->
+                    <div class="col-lg-6 mb-2 mb-lg-0">
+                        <img src="images/travel-banner.png" alt="Travel Banner"
+                            class="img-fluid hero-image">
+                    </div>
+
+                    <!-- Right Side: Content -->
+                    <div class="col-lg-6 text-white text-center text-lg-start">
+                        <p class="tagline mb-3 ms-3">Discover the World Like
+                            Never Before.</p>
+                        <h1 class="display-7 fw-bold mb-4 ms-4">Explore
+                            Breathtaking Destinations</h1>
+                        <a href="#"
+                            class="btn btn-warning btn-lg px-4 py-2 ms-4">Start
+                            Your Journey</a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="display-6 fw-bold mb-5 mt-3" id="About">About
+                        Us</h2>
+                    <!-- Section Heading -->
+                    <div class="section-header">
+                        <h2>About Our Travel App</h2>
+                        <p>
+                            Our travel app is designed to simplify planning,
+                            booking, and experiencing trips
+                            around the world. From discovering hidden gems to
+                            managing itineraries, we provide
+                            smart tools that transform how you explore.
+                        </p>
+                    </div>
+
+                    <!-- Mission Statement -->
+                    <div class="mission">
+                        <h3>Our Mission</h3>
+                        <p>
+                            Our mission is to empower travelers with
+                            intelligent,
+                            personalized, and seamless
+                            travel experiences. We aim to connect people with
+                            cultures, destinations, and
+                            opportunities through innovative technology, making
+                            travel more accessible,
+                            sustainable, and inspiring for everyone.
+                        </p>
+                    </div>
+
+                    <!--Features Heading-->
+                    <div class="text-center">
+                        <h2 class="display-6 fw-bold mb-5"
+                            id="Features">Features</h2>
+                    </div>
+                    <!--Features-->
+                    <div class="features">
+                        <div class="feature-card">
+                            <img src="images/Destination.png"
+                                alt="Smart Destination Discovery">
+                            <h4>Smart Destination Discovery</h4>
+                            <p>
+                                Get personalized destination suggestions based
+                                on
+                                your interests, budget,
+                                and travel history. Discover trending locations
+                                and
+                                hidden gems instantly.
+                            </p>
+                        </div>
+
+                        <div class="feature-card">
+                            <img src="images/AI.png"
+                                alt="AI Itinerary Planner">
+                            <h4>AI Itinerary Planner</h4>
+                            AI Itinerary Planner is a smart travel planning tool
+                            that helps users create personalized travel plans
+                            quickly and easily 🌍✈️.
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <img src="images/Booking.png"
+                            alt="Seamless Booking">
+                        <h4>Seamless Booking</h4>
+                        <p>
+                            Book flights, hotels, and experiences directly
+                            within the app
+                            with secure payment integration and real-time
+                            price tracking.
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <img src="images/Travel.png" alt="Travel">
+                        <h4>24/7 Travel Support</h4>
+                        <p>
+                            Access round-the-clock assistance, travel
+                            updates, and emergency support wherever your journey
+                            takes you.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="bg-light section-padding">
+            <div class="container">
+                <h2 class="text-center fw-bold mb-5 mt-3" id="Services">Our
+                    Premium Services</h2>
+                <div class="row g-4">
+
+                    <!-- Service 1 -->
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="card text-center h-100 shadow-sm">
+                            <div class="card-body">
+                                <i
+                                    class="bi bi-wifi display-5 text-primary"></i>
+                                <h5 class="mt-3">Free WiFi</h5>
+                                <p>High-speed internet access in all rooms.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="card text-center h-100 shadow-sm">
+                            <div class="card-body">
+                                <i
+                                    class="bi bi-cup-hot display-5 text-primary"></i>
+                                <h5 class="mt-3">Restaurant</h5>
+                                <p>Multi-cuisine dining with premium chefs.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="card text-center h-100 shadow-sm">
+                            <div class="card-body">
+                                <i
+                                    class="bi bi-car-front display-5 text-primary"></i>
+                                <h5 class="mt-3">Free Parking</h5>
+                                <p>Secure parking facility for guests.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="card text-center h-100 shadow-sm">
+                            <div class="card-body">
+                                <i
+                                    class="bi bi-water display-5 text-primary"></i>
+                                <h5 class="mt-3">Swimming Pool</h5>
+                                <p>Outdoor pool with relaxing atmosphere.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Service 5 -->
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="card text-center h-100 shadow-sm">
+                            <div class="card-body">
+                                <i
+                                    class="bi bi-heart-pulse display-5 text-primary"></i>
+                                <h5 class="mt-3">Fitness Center</h5>
+                                <p>Modern gym with advanced equipment.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Service 6 -->
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="card text-center h-100 shadow-sm">
+                            <div class="card-body">
+                                <i
+                                    class="bi bi-calendar-check display-5 text-primary"></i>
+                                <h5 class="mt-3">Conference Hall</h5>
+                                <p>Fully equipped meeting and event
+                                    space.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Service 7 -->
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="card text-center h-100 shadow-sm">
+                            <div class="card-body">
+                                <i
+                                    class="bi bi-airplane display-5 text-primary"></i>
+                                <h5 class="mt-3">Airport Pickup</h5>
+                                <p>Convenient airport transfer service.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Service 8 -->
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="card text-center h-100 shadow-sm">
+                            <div class="card-body">
+                                <i
+                                    class="bi bi-shield-check display-5 text-primary"></i>
+                                <h5 class="mt-3">24/7 Security</h5>
+                                <p>Round-the-clock safety and
+                                    surveillance.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--Destinations Heading-->
+        <div class="text-center">
+            <h2 class="display-6 fw-bold mb-5 mt-4"
+                id="Destinations">Destinations</h2>
+        </div>
+
+        <section class="iconic-places">
+            <div class="iconic-places-s1">
+                <h2>Iconic places you need to see</h2>
+            </div>
+
+            <div class="iconic-places-s2">
+
+                <div class="iconic-places-s2-card">
+                    <img src="images/iconic-img-1.jpg" alt="Rome, Italy">
+                    <h1>Rome, Italy</h1>
+                    <p>Rome, Italy is a historic city known for its ancient
+                        ruins, stunning architecture, and vibrant street
+                        life.
+                        From the Colosseum and Roman Forum to charming
+                        piazzas
+                        and world-class cuisine, Rome blends timeless
+                        history
+                        with modern culture in an unforgettable setting.
+                    </p>
+                </div>
+
+                <div class="iconic-places-s2-card">
+                    <img src="images/iconic-img-2.jpg" alt="Paris, France">
+                    <h1>Paris, France</h1>
+                    <p>Paris, France is a world-famous city known for its
+                        elegant architecture, rich art scene, and romantic
+                        atmosphere. From iconic landmarks to charming cafés,
+                        Paris blends history, culture, and modern style in
+                        one
+                        unforgettable destination.
+                    </p>
+                </div>
+
+                <div class="iconic-places-s2-card">
+                    <img src="images/iconic-img-3.jpg" alt="Las Vegas, NV">
+                    <h1>Las Vegas, NV</h1>
+                    <p>Las Vegas, Nevada is a vibrant desert city renowned
+                        for
+                        its world-class entertainment, luxury resorts, and
+                        dynamic nightlife. Famous for its iconic Strip, it
+                        offers dazzling shows, fine dining, and nonstop
+                        excitement.
+                    </p>
+                </div>
+
+                <div class="iconic-places-s2-card">
+                    <img src="images/iconic-img-4.jpg"
+                        alt="Reykjavik, Iceland">
+                    <h1>Reykjavik, Iceland</h1>
+                    <p>Reykjavik, Iceland is a charming coastal capital
+                        known
+                        for its colorful houses, creative culture, and
+                        breathtaking natural surroundings. It serves as a
+                        gateway to glaciers, volcanoes, hot springs, and the
+                        spectacular Northern Lights.
+                    </p>
+                </div>
+
+                <div class="iconic-places-s2-card">
+                    <img src="images/nz.jpg" alt="New Zealand">
+                    <h1>New Zealand</h1>
+                    <p>New Zealand is a stunning island nation known for its
+                        diverse landscapes, from fjords and mountains to
+                        pristine
+                        beaches and vibrant cities. It offers unforgettable
+                        outdoor adventures and a rich cultural heritage.
+                        spectacular Northern Lights.
+                    </p>
+                </div>
+
+                <div class="iconic-places-s2-card">
+                    <img src="images/aus.jpg" alt="Australia">
+                    <h1>Australia</h1>
+                    <p>Australia is a diverse and vibrant country known for
+                        its
+                        stunning natural beauty, from the Great Barrier Reef
+                        to
+                        the red deserts of the Outback. It offers unique
+                        wildlife,
+                        world-class cities, and unforgettable outdoor
+                        experiences.
+                    </p>
+                </div>
+
+                <div class="iconic-places-s2-card">
+                    <img src="images/ny.jpg" alt="New York">
+                    <h1>New York</h1>
+                    <p>New York is a vibrant city known for its iconic
+                        landmarks, world-class museums, Broadway shows, and
+                        diverse neighborhoods. It's a global hub for
+                        finance,
+                        fashion, and culture.the red deserts of the Outback.
+                        It offers unique
+                        wildlife, world-class cities, and unforgettable
+                        outdoor experiences.
+                    </p>
+                </div>
+
+                <div class="iconic-places-s2-card">
+                    <img src="images/Ln.jpg" alt="London">
+                    <h1>London</h1>
+                    <p>London is a vibrant city known for its iconic
+                        landmarks, world-class museums, Broadway shows, and
+                        diverse neighborhoods. It's a global hub for
+                        finance,
+                        fashion, and culture.the red deserts of the Outback.
+                        It offers unique
+                        wildlife, world-class cities, and unforgettable
+                        outdoor experiences.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Room Booking Section -->
+        <section class="py-5 bg-light">
+            <div class="container">
+                <h2 class="text-center fw-bold mb-5" id="RoomBooking">Book
+                    Your Hotel Room</h2>
+
+                <div class="row g-4">
+
+                    <!-- Room 1 -->
+                    <div class="col-md-4">
+                        <div class="card shadow-sm h-100 text-center">
+                            <img src="images/room1.jpg" class="card-img-top"
+                                alt="Deluxe Room">
+                            <div class="card-body">
+                                <h5 class="card-title">Deluxe Room</h5>
+                                <p>Comfortable king-size bed with city
+                                    view.</p>
+                                <h6 class="text-primary">$120</h6>
+                                <button class="btn btn-warning mt-2">
+                                    Book Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Room 2 -->
+                    <div class="col-md-4">
+                        <div class="card shadow-sm h-100 text-center">
+                            <img src="images/room2.jpg" class="card-img-top"
+                                alt="Family Suite">
+                            <div class="card-body">
+                                <h5 class="card-title">Family Suite</h5>
+                                <p>Large suite perfect for families.</p>
+                                <h6 class="text-primary">$180</h6>
+                                <button class="btn btn-warning mt-2">
+                                    Book Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Room 3 -->
+                    <div class="col-md-4">
+                        <div class="card shadow-sm h-100 text-center">
+                            <img src="images/room3.jpg"
+                                class="card-img-top h-100"
+                                alt="Luxury Suite">
+                            <div class="card-body">
+                                <h5 class="card-title">Luxury Suite</h5>
+                                <p>Premium suite with private lounge.</p>
+                                <h6 class="text-primary">$250</h6>
+                                <button class="btn btn-warning mt-2">
+                                    Book Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Room 4 -->
+                    <div class="col-md-4">
+                        <div class="card shadow-sm h-100 text-center">
+                            <img src="images/room4.jpg"
+                                class="card-img-top h-100"
+                                alt="Single Room">
+                            <div class="card-body">
+                                <h5 class="card-title">Single Room</h5>
+                                <p>Comfortable room for solo travelers with
+                                    modern amenities.</p>
+                                <h6 class="text-primary">$80</h6>
+                                <button class="btn btn-warning mt-2">
+                                    Book Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Room 5 -->
+                    <div class="col-md-4">
+                        <div class="card shadow-sm h-100 text-center">
+                            <img src="images/room5.jpg" class="card-img-top"
+                                alt="Executive Room">
+                            <div class="card-body">
+                                <h5 class="card-title">Executive Room</h5>
+                                <p>Premium comfort with workspace and city
+                                    skyline view.</p>
+                                <h6 class="text-primary">$160</h6>
+                                <button class="btn btn-warning mt-2">
+                                    Book Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Room 6 -->
+                    <div class="col-md-4">
+                        <div class="card shadow-sm h-100 text-center">
+                            <img src="images/room6.jpg"
+                                class="card-img-top h-100"
+                                alt="Presidential Suite">
+                            <div class="card-body">
+                                <h5 class="card-title">Presidential
+                                    Suite</h5>
+                                <p>Ultra-luxury suite with private lounge
+                                    and premium services.</p>
+                                <h6 class="text-primary">$400</h6>
+                                <button class="btn btn-warning mt-2">
+                                    Book Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Booking Form -->
+                <div class="row justify-content-center mt-5">
+                    <div class="col-lg-6">
+                        <div class="card shadow p-4">
+                            <h4 class="text-center mb-3">Complete Your
+                                Booking</h4>
+
+                            <form>
+
+                                <div class="mb-3">
+                                    <label class="form-label">Selected
+                                        Room</label>
+
+                                    <input type="text" id="roomType"
+                                        class="form-control"
+                                        placeholder="Select the room you want to book">
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label">Full
+                                        Name</label>
+                                    <input type="text" class="form-control"
+                                        placeholder="Enter your full name">
+                                </div>
+
+                                <div class="mb-3">
+                                    <label
+                                        class="form-label">Check-In</label>
+                                    <input type="date" id="checkin"
+                                        class="form-control"
+                                        placeholder="..">
+                                </div>
+
+                                <div class="mb-3">
+                                    <label
+                                        class="form-label">Check-Out</label>
+                                    <input type="date" id="checkout"
+                                        class="form-control" required
+                                        placeholder="..">
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="guests"
+                                        class="form-label">Guests</label>
+                                    <select id="guests" class="form-select">
+                                        <option>Select</option>
+                                        <option>1 Guest</option>
+                                        <option>2 Guests</option>
+                                        <option>3 Guests</option>
+                                        <option>4 Guests</option>
+                                        <option>5 Guests</option>
+                                        <option>6 Guests</option>
+                                    </select>
+                                </div>
+
+                                <h5 class="text-center mb-3"
+                                    id="totalPrice"></h5>
+
+                                <button class="btn btn-success w-100"
+                                    type="button">
+                                    Confirm Booking
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-padding">
+            <div class="container card-shadow">
+                <div class="row justify-content-center">
+                    <h2 class="text-center fw-bold mb-4 mt-3"
+                        id="Contact">Contact
+                        Us</h2>
+                    <div class="col-12 col-md-8 col-lg-6">
+                        <form class="shadow p-4 rounded">
+
+                            <div class="mb-3">
+                                <label class="form-label">Full
+                                    Name</label>
+                                <input type="text"
+                                    class="form-control"
+                                    placeholder="Full Nmae"
+                                    required>
+                            </div>
+                            <div class="mb-3">
+                                <label
+                                    class="form-label">Email</label>
+                                <input type="email"
+                                    class="form-control"
+                                    placeholder="Enter Your E-mail"
+                                    required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label
+                                    class="form-label">Contact</label>
+                                <input type="tel"
+                                    class="form-control"
+                                    placeholder="Enter Your Number"
+                                    required>
+                            </div>
+                            <button type="submit"
+                                class="btn btn-warning w-100">Submit</button>
+                        </form>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Subscribe Section -->
+        <section class="subscribe py-5 bg-light mt-5">
+            <div class="container">
+                <div class="row justify-content-center mt-3">
+                    <div class="col-lg-6 text-center">
+
+                        <h2 class="mb-4">
+                            Subscribe and get exclusive <br>
+                            deals & offer
+                        </h2>
+
+                        <form class="d-flex justify-content-center">
+                            <input
+                                type="email"
+                                class="form-control me-2"
+                                placeholder="Enter your email">
+
+                            <button type="button" class="btn btn-primary">
+                                Subscribe
+                            </button>
+                        </form>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer Section -->
+        <footer class="bg-dark text-white text-center py-4 mt-5">
+            <div class="container">
+                <h5 class="mb-4">Connect with Me</h5>
+
+                <div class="social-icons">
+
+                    <a
+                        href="https://www.linkedin.com/in/abdul-rahuman-mujeeb-v-a-0a54b3394"
+                        rel="noopener noreferrer"
+                        target="_blank" class="linkedin me-3"
+                        aria-label="LinkedIn">
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+
+                    <a
+                        href="https://github.com/Abdul-Rahuman-Mujeeb-AA"
+                        rel="noopener noreferrer"
+                        target="_blank" class="github" aria-label="GitHub">
+                        <i class="bi bi-github"></i>
+                    </a>
+
+                    <a
+                        href="#"
+                        rel="noopener noreferrer"
+                        target="_blank" class="facebook ms-3"
+                        aria-label="Facebook">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+
+                    <a
+                        href="#"
+                        rel="noopener noreferrer"
+                        target="_blank" class="twitter ms-3"
+                        aria-label="Twitter">
+                        <i class="bi bi-twitter"></i>
+                    </a>
+                </div>
+
+                <p class="mt-3 mb-0">© 2026 Abdul Rahuaman Mujeeb |
+                    All
+                    Rights
+                    Reserved</p>
+            </div>
+        </footer>
+
+        <!-- Bootstrap JS -->
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+</html>
